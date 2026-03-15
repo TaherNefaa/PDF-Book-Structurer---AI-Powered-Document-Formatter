@@ -1,13 +1,6 @@
-&lt;p align="center"&gt;
-  &lt;h1 align="center"&gt;📚 PDF Book Structurer&lt;/h1&gt;
-  &lt;p align="center"&gt;AI-powered tool that turns messy PDF books into clean, structured documents&lt;/p&gt;
-&lt;/p&gt;
+<p align="center"> <h1 align="center">📚 PDF Book Structurer</h1> <p align="center">AI-powered tool that turns messy PDF books into clean, structured documents</p> </p>
 
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/python-3.10+-blue.svg" alt="Python 3.10+"&gt;
-  &lt;img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT License"&gt;
-  &lt;img src="https://img.shields.io/badge/status-alpha-orange.svg" alt="Alpha"&gt;
-&lt;/p&gt;
+
 
 ---
 
