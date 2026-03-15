@@ -1,0 +1,26 @@
+# PDF & extraction
+pdfplumber>=0.10.0
+PyMuPDF>=1.23.0
+pytesseract>=0.3.10
+pdf2image>=1.16.3
+Pillow>=10.0.0
+
+# IA / API (ton Groq)
+groq>=0.4.0
+
+# Export
+python-docx>=1.1.0
+
+# Configuration & validation
+pydantic>=2.0.0
+PyYAML>=6.0.1
+
+# Utilitaires
+numpy>=1.24.0
+python-Levenshtein>=0.23.0
+
+# Optionnel: Interface web future
+# streamlit>=1.28.0
+
+# Dev
+pytest>=7.4.0

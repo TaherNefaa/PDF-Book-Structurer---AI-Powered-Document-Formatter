@@ -1,0 +1,33 @@
+{
+  "document_type": "book",
+  "page_size": "A4",
+  "font_family": "Garamond",
+  "body_font_size": 11,
+  "line_spacing": 1.5,
+  "margin_top": "2.5cm",
+  "margin_bottom": "2.5cm",
+  "margin_left": "2.5cm",
+  "margin_right": "2.5cm",
+  "chapter_style": "center",
+  "include_toc": true,
+  "page_numbers": true,
+  "text_align": "justify",
+  
+  "use_ai_for_toc": true,
+  "toc_start_page": null,
+  "toc_end_page": null,
+  "toc_extra_pages_after_start": 2,
+  "toc_candidate_pages": 4,
+  
+  "tolerance_page": 10,
+  "seuil_similarite": 0.6,
+  "max_pages_chunk": 50,
+  
+  "nettoyer_headers": true,
+  "nettoyer_footers": true,
+  "nettoyer_numeros_page": true,
+  
+  "output_pdf": false,
+  "output_docx": true,
+  "output_latex_source": false
+}
